@@ -6,9 +6,10 @@ export default function Studentheader() {
 
   const logout = () => {
     localStorage.removeItem("user");
-    navigate("/login");
-  };
-
+    setEmail("");
+        setUserType("");
+        nav("/")
+    }
   return (
     <>
       <div
@@ -27,7 +28,8 @@ export default function Studentheader() {
             }}
           >
 
-            {/* Logo */}
+            {
+            /* Logo */}
             <div className="site-logo">
 
               <Link to="/">

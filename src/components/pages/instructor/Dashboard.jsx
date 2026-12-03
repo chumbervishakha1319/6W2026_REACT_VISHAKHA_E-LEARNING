@@ -208,7 +208,7 @@ export default function InstructorDashboard() {
 
   return (
 
-    <div className="container-fluid mt-4">
+    <div className="container-fluid mt-4 dasboardIn">
 
       <h2 className="mb-4">
         Instructor Dashboard

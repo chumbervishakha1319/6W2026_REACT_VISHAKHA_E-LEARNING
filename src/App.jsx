@@ -172,10 +172,7 @@ function App() {
             element={<Coursedetail />}
           />
 
-          {/* IMPORTANT:
-             Public Instructor listing da path instructors kita
-             kyunki /instructor Instructor Panel layi use ho reha aa
-          */}
+          
 
           <Route
             path="instructors"
@@ -201,6 +198,14 @@ function App() {
             path="signup"
             element={<Signup />}
           />
+          <Route
+          path="login"
+          element={
+            <PublicRoute>
+              <Login />
+            </PublicRoute>
+          }
+        />
 
         </Route>
 
@@ -209,14 +214,7 @@ function App() {
         {/* LOGIN */}
         {/* ============================================ */}
 
-        <Route
-          path="/login"
-          element={
-            <PublicRoute>
-              <Login />
-            </PublicRoute>
-          }
-        />
+        
 
 
         {/* ============================================ */}

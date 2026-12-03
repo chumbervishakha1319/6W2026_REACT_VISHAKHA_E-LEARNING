@@ -46,9 +46,7 @@ export default function Login() {
           email.trim().toLowerCase()
       );
 
-      console.log("LOGIN EMAIL:", email);
-      console.log("FOUND USER:", user);
-      console.log("USER ROLE:", user?.userType);
+
 
       // ==============================
       // 3. User Not Found
@@ -67,7 +65,6 @@ export default function Login() {
         .trim()
         .toLowerCase();
 
-      console.log("ROLE:", role);
 
       if (
         role !== "admin" &&
@@ -134,7 +131,7 @@ export default function Login() {
   };
 
   return (
-    <div className="row justify-content-center">
+    <div className="row justify-content-center p-5 my-5">
       <div className="col-md-6">
         <div className="card shadow p-4">
 
